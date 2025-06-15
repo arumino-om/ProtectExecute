@@ -19,4 +19,5 @@ int main(int argc, char* argv[])
 	Log::LDebug(program_path);
 	PELoader loader(program_path);
 	if (loader.Initialized) Log::LDebug("[Main] initialize done.");
+	loader.ExecutePE();
 }
